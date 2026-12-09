@@ -1,5 +1,6 @@
 ---
 title: "NCLT Chandigarh Approves Utilisation of Securities Premium to Set Off Accumulated Losses of Rs. 99.59 Crores"
+seo_title: "Securities Premium Set Off Against Losses of Rs. 99.59 Crores"
 date: 2026-03-29
 author: "Vaibhav Sharma"
 categories: ["Company"]

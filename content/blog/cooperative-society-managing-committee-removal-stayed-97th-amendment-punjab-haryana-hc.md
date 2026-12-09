@@ -1,5 +1,6 @@
 ---
 title: "Removal of Cooperative Society's Managing Committee by Assistant Registrar Stayed as Prima Facie Contrary to the 97th Constitutional Amendment: Punjab and Haryana High Court"
+seo_title: "Removal of Cooperative Society's Managing Committee Stayed"
 date: 2026-08-14
 categories: ["Civil"]
 tags: ["Cooperative Societies", "Assistant Registrar Cooperative Societies", "Managing Committee", "97th Constitutional Amendment", "Writ Petition", "Interim Stay", "Article 226", "Punjab and Haryana High Court"]

@@ -1,5 +1,6 @@
 ---
 title: "Contempt Appeal Allowed, Appellant Discharged: Punjab and Haryana High Court Holds Contempt Bench Must Await Outcome of Pending Appeal Against Underlying CLB/NCLT Order"
+seo_title: "Contempt Bench Must Await Appeal Against CLB/NCLT Order"
 date: 2025-02-01
 categories: ["Company"]
 tags: ["Contempt", "Companies Act", "CLB", "NCLT", "Punjab and Haryana High Court"]

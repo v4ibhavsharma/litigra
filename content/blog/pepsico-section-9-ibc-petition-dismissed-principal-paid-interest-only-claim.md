@@ -1,5 +1,6 @@
 ---
 title: "Section 9 IBC Petition Dismissed Where Principal Debt Paid During Pendency and Operational Creditor Claims Only Interest: PepsiCo India Holdings, NCLT Chandigarh"
+seo_title: "Section 9 IBC Petition Dismissed Where Only Interest Claimed"
 date: 2025-01-06
 categories: ["Insolvency"]
 tags: ["Section 9 IBC", "Operational Creditor", "CIRP", "Interest", "PepsiCo", "NCLT Chandigarh"]

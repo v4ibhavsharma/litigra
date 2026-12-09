@@ -1,5 +1,6 @@
 ---
 title: "High Court Under Article 226 Can Extend Time for Payment Under One Time Settlement by Bank Where Borrower Proves Bona Fides: Punjab and Haryana High Court Lays Down Guidelines"
+seo_title: "High Court Can Extend Time for One Time Settlement Payment"
 date: 2022-07-16
 categories: ["Civil"]
 tags: ["Article 226", "One Time Settlement", "OTS", "SBI", "COVID-19", "Writ Petition", "Bank Settlement", "Extension of Time"]

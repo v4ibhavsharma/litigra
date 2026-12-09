@@ -1,5 +1,6 @@
 ---
 title: "Anticipatory Bail Dismissed Under Sections 406 and 420 IPC Where Prima Facie Case of Double Sale of Flat Established and Custodial Interrogation Necessary"
+seo_title: "Anticipatory Bail Refused in Double Sale of Flat Case"
 date: 2024-03-24
 categories: ["Criminal"]
 tags: ["anticipatory bail", "double sale", "fraud", "custodial interrogation", "real estate"]

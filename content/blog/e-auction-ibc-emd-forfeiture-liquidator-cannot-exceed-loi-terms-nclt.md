@@ -1,5 +1,6 @@
 ---
 title: "Liquidator Cannot Unilaterally Impose Forfeiture Conditions Beyond the Letter of Intent in E-Auction Under Section 60(5) IBC; Excess Amount Beyond EMD Ordered Refunded: NCLT Chandigarh"
+seo_title: "Liquidator Cannot Forfeit Beyond Letter of Intent Terms: NCLT"
 date: 2023-01-23
 categories: ["Insolvency"]
 tags: ["Section 60 IBC", "e-auction", "liquidator", "EMD forfeiture", "Letter of Intent", "NCLT"]

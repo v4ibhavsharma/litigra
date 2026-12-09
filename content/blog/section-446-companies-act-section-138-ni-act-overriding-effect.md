@@ -1,5 +1,6 @@
 ---
 title: "Section 446 Companies Act Cannot Override Section 138 Negotiable Instruments Act; NI Act Has Overriding Effect by Virtue of Section 143(1): Punjab and Haryana High Court"
+seo_title: "Section 446 Companies Act Cannot Override Section 138 NI Act"
 date: 2018-09-08
 categories: ["Criminal", "Company"]
 tags: ["Section 138 NI Act", "Section 446 Companies Act", "cheque dishonour", "overriding jurisdiction", "winding up"]

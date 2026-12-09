@@ -1,5 +1,6 @@
 ---
 title: "Impleadment Under Order I Rule 10 CPC in a Section 92 CPC Suit Concerning Charitable Trust Set Aside: Punjab and Haryana High Court"
+seo_title: "Impleadment in Section 92 CPC Charitable Trust Suit Set Aside"
 date: 2025-01-22
 categories: ["Civil"]
 tags: ["Order I Rule 10 CPC", "Section 92 CPC", "Charitable Trust", "Impleadment", "Civil Revision"]

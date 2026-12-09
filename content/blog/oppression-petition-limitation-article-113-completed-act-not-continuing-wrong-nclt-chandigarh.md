@@ -1,5 +1,6 @@
 ---
 title: "Removal from Register of Members Is a Completed Act, Not a Continuing Wrong: NCLT Chandigarh Dismisses Oppression Petition Under Sections 241 and 242 as Barred by Limitation"
+seo_title: "Removal from Register of Members Not a Continuing Wrong: NCLT"
 date: 2026-09-22
 categories: ["Company"]
 tags: ["Oppression and Mismanagement", "Section 241", "Section 242", "Limitation", "Article 113 Limitation Act", "Section 433", "Continuing Wrong", "Section 22 Limitation Act", "Register of Members", "NCLT Chandigarh"]

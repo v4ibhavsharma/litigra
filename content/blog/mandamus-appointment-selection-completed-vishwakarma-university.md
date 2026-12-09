@@ -1,5 +1,6 @@
 ---
 title: "Mandamus Directing University to Consider Candidate for Appointment Where Selection Process Was Completed but Appointment Withheld Without Reason"
+seo_title: "Mandamus to University to Consider Selected Candidate"
 date: 2024-08-24
 categories: ["Service Law"]
 tags: ["mandamus", "appointment", "selection-process", "university", "public-law"]

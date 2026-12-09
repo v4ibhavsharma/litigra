@@ -1,5 +1,6 @@
 ---
 title: "Assignment Deed for Transfer of Loan by Asset Reconstruction Company Falls Under Article 62(c) and Not Article 23 of the Indian Stamp Act; Recovery of Deficient Stamp Duty Barred by Limitation Under Section 47-A: Punjab and Haryana High Court"
+seo_title: "ARC Loan Assignment Deed Falls Under Article 62(c), Stamp Act"
 date: 2021-10-29
 categories: ["Tax"]
 tags: ["Section 47-A Indian Stamp Act", "Article 62(c)", "Article 23", "Stamp Duty", "Assignment Deed", "Conveyance", "Asset Reconstruction Company", "Chief Controlling Revenue Authority", "Section 56", "Section 73", "Mortgage Deed", "Punjab and Haryana High Court"]

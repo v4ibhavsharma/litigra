@@ -1,5 +1,6 @@
 ---
 title: "Consensual Relationship Between Adults Cannot Be Converted Into Rape on False Promise of Marriage Where Prosecutrix Was a Married Woman"
+seo_title: "Consensual Relationship Not Rape Where Prosecutrix Was Married"
 date: 2026-03-24
 categories: ["Criminal"]
 tags: ["Section 376", "Section 482", "Punjab and Haryana High Court", "Supreme Court", "Quashing", "IT Act"]

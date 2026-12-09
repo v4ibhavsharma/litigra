@@ -3,8 +3,9 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>{{ if .IsHome }}Litigra - Litigation and Advisory Practice{{ else }}{{ .Title }} | Litigra{{ end }}</title>
-    {{ $description := .Description | default .Params.abstract | default .Site.Params.description }}
+    <title>{{ if .IsHome }}Litigra - Litigation and Advisory Practice{{ else }}{{ .Params.seo_title | default .Title }} | Litigra{{ end }}</title>
+    {{ $description := .Description | default .Params.abstract | default .Params.brief | default .Site.Params.description }}
+    {{ if or (eq .Type "tags") (and (eq .Kind "taxonomy") (ne .Type "blog")) }}<meta name="robots" content="noindex, follow">{{ end }}
     <meta name="description" content="{{ $description }}">
 
     <!-- Canonical URL -->
@@ -47,6 +48,7 @@
     <link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
 
     <!-- Outfit font self-hosted via @font-face in style.css -->
+    <link rel="preload" href="{{ "fonts/outfit-latin.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
 
     <!-- Styles -->
     <link rel="stylesheet" href="{{ "css/style.css" | relURL }}">
@@ -84,6 +86,7 @@
                 hamburger.addEventListener('click', function(e) {
                     e.stopPropagation();
                     mobileNav.classList.add('active');
+                    hamburger.setAttribute('aria-expanded', 'true');
                     document.body.style.overflow = 'hidden';
                 });
             }
@@ -91,6 +94,7 @@
             if (mobileNavClose) {
                 mobileNavClose.addEventListener('click', function() {
                     mobileNav.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', 'false');
                     document.body.style.overflow = 'auto';
                 });
             }
@@ -102,6 +106,16 @@
                     mobileNav.classList.remove('active');
                     document.body.style.overflow = 'auto';
                 });
+            });
+
+            // Close the menu with the Escape key
+            document.addEventListener('keydown', function(e) {
+                if (e.key === 'Escape' && mobileNav && mobileNav.classList.contains('active')) {
+                    mobileNav.classList.remove('active');
+                    hamburger.setAttribute('aria-expanded', 'false');
+                    document.body.style.overflow = 'auto';
+                    hamburger.focus();
+                }
             });
 
             // Add scrolled class to header on scroll

@@ -1,5 +1,6 @@
 ---
 title: "Proclaimed Offender Order Under Section 82 CrPC Quashed Where Mandatory 30-Day Proclamation Period Was Not Complied With: Punjab and Haryana High Court"
+seo_title: "Proclaimed Offender Order Quashed: 30-Day Period Not Followed"
 date: 2025-12-27
 categories: ["Criminal"]
 tags: ["Section 82 CrPC", "Section 83 CrPC", "proclaimed offender", "warrant issuance", "procedural compliance"]

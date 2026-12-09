@@ -1,6 +1,6 @@
 ---
 title: "Careers"
-description: "Working at Litigra"
+description: "Litigra recruits advocates, interns and paralegal staff for its litigation practice in Chandigarh. How to apply to the firm."
 draft: false
 ---
 

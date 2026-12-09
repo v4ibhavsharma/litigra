@@ -1,5 +1,6 @@
 ---
 title: "NCLT Chandigarh Allows First Motion for Demerger of FreeCharge Payment Technologies Under Sections 230 to 232 of the Companies Act with RBI Conditions"
+seo_title: "NCLT Chandigarh Allows First Motion for FreeCharge Demerger"
 date: 2025-04-27
 categories: ["Company"]
 tags: ["Demerger", "Sections 230-232", "Companies Act", "FreeCharge", "Axis Bank", "RBI", "NCLT Chandigarh"]

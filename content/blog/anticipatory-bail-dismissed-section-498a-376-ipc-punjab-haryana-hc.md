@@ -1,5 +1,6 @@
 ---
 title: "Anticipatory Bail Declined Under Sections 498-A and 376 IPC Where Prima Facie Case of Sexual Assault Within Marriage Established"
+seo_title: "Anticipatory Bail Declined Under Sections 498-A and 376 IPC"
 date: 2024-03-18
 categories: ["Criminal"]
 tags: ["anticipatory-bail", "section-498a", "section-376", "sexual-assault", "marital-cruelty"]

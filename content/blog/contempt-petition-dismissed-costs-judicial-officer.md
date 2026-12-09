@@ -1,5 +1,6 @@
 ---
 title: "Frivolous Contempt Petition Against Judicial Officer Dismissed with Rs. 1,00,000/- Costs: Punjab and Haryana High Court"
+seo_title: "Contempt Petition Against Judicial Officer Dismissed with Costs"
 date: 2026-03-29
 author: "Vaibhav Sharma"
 categories: ["Civil"]

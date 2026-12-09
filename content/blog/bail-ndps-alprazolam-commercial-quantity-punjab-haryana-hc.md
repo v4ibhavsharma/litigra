@@ -1,5 +1,6 @@
 ---
 title: "Bail Granted in NDPS Case Involving Commercial Quantity of Alprazolam Where Recovery Exceeds Prescribed Threshold by a Small Margin"
+seo_title: "Bail in NDPS Case: Alprazolam Marginally Over Commercial Quantity"
 date: 2024-07-22
 categories: ["Criminal"]
 tags: ["bail", "ndps", "alprazolam", "commercial-quantity", "drug-offence"]

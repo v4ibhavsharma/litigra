@@ -46,11 +46,11 @@ sitemap:
       <div class="form-row">
         <div class="form-group">
           <label for="contact-name">Name</label>
-          <input type="text" id="contact-name" name="name" required>
+          <input type="text" id="contact-name" name="name" autocomplete="name" required>
         </div>
         <div class="form-group">
           <label for="contact-email">Email</label>
-          <input type="email" id="contact-email" name="email" required>
+          <input type="email" id="contact-email" name="email" autocomplete="email" inputmode="email" required>
         </div>
       </div>
       <!-- Honeypot field (hidden from real users, catches bots) -->

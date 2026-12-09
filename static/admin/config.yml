@@ -17,6 +17,7 @@ collections:
     slug: "{{slug}}"
     fields:
       - { label: "Title", name: "title", widget: "string" }
+      - { label: "Short search title", name: "seo_title", widget: "string", required: false, hint: "About 60 characters. Shown in Google results and the browser tab. The full title stays on the page." }
       - { label: "Date", name: "date", widget: "datetime" }
       - { label: "Author", name: "author", widget: "string", default: "Vaibhav Sharma" }
       - { label: "Category", name: "categories", widget: "select", options: ["Criminal", "Civil", "Constitutional", "Criminal Tax", "Insolvency", "Company"], default: ["Civil"], multiple: true }

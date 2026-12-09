@@ -1,5 +1,6 @@
 ---
 title: "Summoning Opposite Party as One's Own Witness Is a Deplorable Practice and Cannot Be Permitted Under Order 16 CPC: Punjab and Haryana High Court"
+seo_title: "Summoning Opposite Party as Own Witness Not Permitted"
 date: 2023-03-25
 categories: ["Civil"]
 tags: ["Order 16 CPC", "evidence", "witness examination", "procedural abuse", "revision petition"]

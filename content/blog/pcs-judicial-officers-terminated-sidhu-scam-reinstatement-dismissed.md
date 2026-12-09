@@ -1,5 +1,6 @@
 ---
 title: "Terminated PCS Judicial Officers Cannot Seek Reinstatement After Acquittal Where Earlier Writ Petition Dismissal Attained Finality: Punjab and Haryana High Court"
+seo_title: "Terminated PCS Judicial Officers Cannot Seek Reinstatement"
 date: 2024-10-25
 categories: ["Service Law"]
 tags: ["PCS Judicial", "Termination", "Acquittal", "Reinstatement", "Finality", "Writ Petition"]

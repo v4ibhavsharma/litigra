@@ -1,5 +1,6 @@
 ---
 title: "Magistrate Cannot Order Further Investigation Merely on Complainant's Dissatisfaction with Cancellation Report: Punjab and Haryana High Court Sets Aside Order Under Section 482 CrPC"
+seo_title: "No Further Investigation Merely on Complainant's Dissatisfaction"
 date: 2025-07-25
 categories: ["Criminal"]
 tags: ["Section 482 CrPC", "Further Investigation", "Cancellation Report", "Punjab and Haryana High Court"]

@@ -26,6 +26,7 @@
     document.documentElement.classList.add('disclaimer-active');
     document.body.appendChild(node);
     var btn = node.querySelector('#disclaimer-agree');
+    try { btn.focus({ preventScroll: true }); } catch (e) {}
     btn.addEventListener('click', function() {
         try { localStorage.setItem('litigra-disclaimer-ack', '1'); } catch (e) {}
         document.documentElement.classList.remove('disclaimer-active');

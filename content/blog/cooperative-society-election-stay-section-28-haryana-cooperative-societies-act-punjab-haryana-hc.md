@@ -1,5 +1,6 @@
 ---
 title: "Punjab and Haryana High Court Stays Assistant Registrar's Order Halting a Cooperative Society Election After the Result Was Declared: Section 28(2), Haryana Cooperative Societies Act, 1984"
+seo_title: "High Court Stays Order Halting Cooperative Society Election"
 date: 2026-09-23
 categories: ["Civil"]
 tags: ["Cooperative Societies", "Haryana Cooperative Societies Act 1984", "Section 28", "Society Election", "Election Petition", "Assistant Registrar Cooperative Societies", "Writ Petition", "Interim Stay", "Punjab and Haryana High Court"]

@@ -1,5 +1,6 @@
 ---
 title: "Section 12-AA Registration Upheld for Statutory Body Performing Charitable Purpose of Education and Rural Development: ITAT Chandigarh"
+seo_title: "Section 12-AA Registration Upheld for Statutory Body: ITAT"
 date: 2024-07-25
 categories: ["Tax"]
 tags: ["Section 12-AA", "charitable registration", "income tax", "education", "rural development"]
