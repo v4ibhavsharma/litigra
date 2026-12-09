@@ -1,5 +1,6 @@
 ---
 title: "Complainant's First Appeal Against Acquittal in Section 138 NI Act Case Now Lies Before Sessions Court, Not the High Court: Punjab and Haryana High Court"
+seo_title: "Section 138 NI Act Acquittal Appeal Lies to Sessions Court"
 date: 2025-11-14
 categories: ["Criminal"]
 tags: ["Section 138", "Negotiable Instruments Act", "Acquittal", "Appeal", "Section 372 CrPC", "Section 413 BNSS"]

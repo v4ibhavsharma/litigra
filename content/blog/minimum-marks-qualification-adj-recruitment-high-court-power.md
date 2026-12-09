@@ -1,5 +1,6 @@
 ---
 title: "High Court Has Power to Prescribe Minimum Marks for Additional District Judge Recruitment Under Article 233 of the Constitution: Punjab and Haryana High Court"
+seo_title: "High Court Can Prescribe Minimum Marks for ADJ Recruitment"
 date: 2025-09-26
 categories: ["Service Law"]
 tags: ["ADJ Recruitment", "Article 233", "Minimum Marks", "Judicial Service", "High Court Power"]

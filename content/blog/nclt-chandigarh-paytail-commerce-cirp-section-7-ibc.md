@@ -1,5 +1,6 @@
 ---
 title: "CIRP Admitted Under Section 7 of the Insolvency and Bankruptcy Code Where Debt and Default Are Undisputed: NCLT Chandigarh"
+seo_title: "CIRP Admitted Under Section 7 IBC: NCLT Chandigarh"
 date: 2024-08-16
 categories: ["Insolvency"]
 tags: ["IBC", "Section 7", "CIRP", "NCLT", "Insolvency"]

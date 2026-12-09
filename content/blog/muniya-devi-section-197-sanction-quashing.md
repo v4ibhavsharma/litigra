@@ -1,5 +1,6 @@
 ---
 title: "Criminal Complaint Against Serving Police Officer Quashed for Want of Sanction Under Section 197 Cr.P.C."
+seo_title: "Complaint Against Police Officer Quashed: No Section 197 Sanction"
 date: 2023-12-08
 categories: ["Criminal"]
 tags: ["Section 197", "Cr.P.C.", "Punjab and Haryana High Court", "Sanction for Prosecution", "Police Officer"]

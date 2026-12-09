@@ -1,5 +1,6 @@
 ---
 title: "Suit for Permanent Injunction Simpliciter Not Maintainable Where Title and Possession are in Dispute"
+seo_title: "Bare Injunction Suit Not Maintainable: Title, Possession Disputed"
 date: 2026-03-29
 categories: ["Civil"]
 tags: ["Injunction", "Section 41(h)", "Punjab and Haryana High Court", "Specific Relief Act"]

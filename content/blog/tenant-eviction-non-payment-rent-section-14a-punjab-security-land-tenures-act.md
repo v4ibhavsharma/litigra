@@ -1,5 +1,6 @@
 ---
 title: "Tenant Who Fails to Use Statutory Remedy Under Section 14(A)(iii) of the Punjab Security of Land Tenures Act Cannot Plead Non-Issuance of Receipt to Resist Eviction: Punjab and Haryana High Court"
+seo_title: "Tenant Cannot Plead Non-Issuance of Receipt to Resist Eviction"
 date: 2024-05-05
 categories: ["Civil"]
 tags: ["Punjab Security of Land Tenures Act", "Section 14A", "Tenant Eviction", "Non-Payment of Rent", "Batai", "Revenue Court", "LPA"]

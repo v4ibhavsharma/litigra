@@ -1,5 +1,6 @@
 ---
 title: "Travel Permission Granted on Conditions Despite Dismissal of Quashing Petition Under Section 528 BNSS"
+seo_title: "Travel Permission Granted Despite Dismissal of Quashing Petition"
 date: 2024-09-20
 categories: ["Criminal"]
 tags: ["section-528-bnss", "quashing-petition", "travel-permission", "fir", "criminal-procedure"]

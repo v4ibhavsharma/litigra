@@ -1,5 +1,6 @@
 ---
 title: "Writ Petitions by Banks and Insurance Companies Challenging SLGC Orders Under Pradhan Mantri Fasal Bima Yojana Dismissed; Minor Discrepancies Cannot Absolve Liability"
+seo_title: "PMFBY Crop Insurance: Writs by Banks and Insurers Dismissed"
 date: 2023-11-20
 categories: ["Civil"]
 tags: ["crop insurance", "PMFBY", "SLGC orders", "farmer grievances", "insurance liability"]

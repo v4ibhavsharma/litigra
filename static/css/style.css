@@ -3573,3 +3573,64 @@ html {
         gap: 1.25rem;
     }
 }
+
+/* ========================================
+   Audit fixes, 09.12.2026
+   ======================================== */
+
+/* Smallest labels were 9 to 10px; bring them up to a readable size */
+.home-article-cat,
+.blog-card-category,
+.article-hero-cat,
+.related-card-category { font-size: 0.6875rem; }
+.pa-card-recent-label { font-size: 0.6875rem; color: rgba(0,0,0,0.62); }
+.pa-card-num { font-size: 0.75rem; color: rgba(0,0,0,0.6); }
+.home-article-date,
+.blog-card-readtime,
+.blog-card-date,
+.credential-label,
+.sidebar-label,
+.sidebar-download { font-size: 0.75rem; }
+.blog-filter-pill { font-size: 0.6875rem; }
+@media (max-width: 768px) {
+    .credential-label { font-size: 0.6875rem; }
+    .blog-filter-pill { font-size: 0.6875rem; }
+    .sidebar-link { font-size: 0.8125rem; }
+}
+
+/* Contact form: iPhone Safari zooms into any field with text under 16px */
+.contact-form input,
+.contact-form textarea { font-size: 1rem; }
+.contact-form .btn,
+.contact-form button[type="submit"] {
+    min-height: 3rem;
+    font-size: 0.8rem;
+}
+
+/* Touch screens: give links and buttons a comfortable tap area */
+@media (pointer: coarse) {
+    .blog-filter-pill { padding: 0.7rem 0.95rem; }
+    .sidebar-link { padding-top: 0.6rem; padding-bottom: 0.6rem; }
+    .footer-link { display: inline-block; padding: 0.7rem 0; }
+    .footer-nav { row-gap: 0; }
+    .section-link,
+    .article-hero-download,
+    .back-link a,
+    .team-work-more-btn { display: inline-block; padding-top: 0.6rem; padding-bottom: 0.6rem; }
+    .hamburger { min-width: 44px; min-height: 44px; }
+}
+
+/* Keyboard users: show where focus is */
+a:focus-visible,
+button:focus-visible {
+    outline: 2px solid var(--color-black);
+    outline-offset: 3px;
+}
+.article-hero a:focus-visible,
+.pa-hero a:focus-visible,
+.disclaimer-splash a:focus-visible,
+.disclaimer-splash button:focus-visible,
+.cta-banner a:focus-visible { outline-color: var(--color-white); }
+@media (pointer: coarse) {
+    .hamburger { justify-content: center; align-items: center; }
+}

@@ -2,7 +2,7 @@
 title: "THE FIRM"
 type: "page"
 layout: "about"
-description: "Litigra is a Chandigarh-based litigation and advisory practice founded in 2016, with operations in Delhi. The firm appears before the Supreme Court of India, the High Courts of Punjab and Haryana, Himachal Pradesh, and Delhi, the NCLT at Chandigarh and New Delhi, the NCLAT, and civil courts across Punjab and Haryana."
+description: "Litigra is a Chandigarh-based litigation and advisory practice founded in 2016, with operations in Delhi. The firm's forums, practice areas and approach."
 sitemap:
   changefreq: yearly
   priority: 0.7

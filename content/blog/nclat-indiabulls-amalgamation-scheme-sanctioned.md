@@ -1,5 +1,6 @@
 ---
 title: "Tribunal Should Not Interfere with Commercial Wisdom of Shareholders in Approving Amalgamation Scheme Under Sections 230 to 232: NCLAT Sanctions Indiabulls Real Estate Merger"
+seo_title: "NCLAT Sanctions Indiabulls Real Estate Amalgamation Scheme"
 date: 2025-01-11
 categories: ["Company"]
 tags: ["Amalgamation", "NCLAT", "Companies Act", "Section 230-232"]

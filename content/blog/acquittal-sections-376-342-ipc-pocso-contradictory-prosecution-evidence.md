@@ -1,5 +1,6 @@
 ---
 title: "Accused Acquitted Under Sections 376/342 IPC and Section 4 POCSO Where Prosecution Evidence Found Contradictory and Unreliable"
+seo_title: "Acquittal Under Section 376 IPC and POCSO: Unreliable Evidence"
 date: 2019-01-14
 categories: ["Criminal"]
 tags: ["acquittal", "POCSO", "unreliable evidence", "IPC sections 376 and 342"]

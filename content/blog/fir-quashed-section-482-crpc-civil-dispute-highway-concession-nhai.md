@@ -1,5 +1,6 @@
 ---
 title: "FIR Under Sections 406 and 420 IPC Quashed Where Non-Payment of Dues Under Highway Concession Agreement Is a Purely Civil Dispute"
+seo_title: "FIR Quashed: Highway Concession Dues a Purely Civil Dispute"
 date: 2024-03-15
 categories: ["Criminal"]
 tags: ["FIR quashed", "civil dispute", "highway concession", "NHAI", "Section 482 CrPC"]

@@ -1,5 +1,6 @@
 ---
 title: "Examination of Witness via Video Conferencing Directed in Section 13 Hindu Marriage Act Proceedings Adhering to Model Video Conferencing Rules: Punjab and Haryana High Court"
+seo_title: "Video Conferencing Examination of Witness: Hindu Marriage Act"
 date: 2021-05-02
 categories: ["Family Law"]
 tags: ["video conferencing", "witness examination", "Section 13 HMA", "Family Court", "technology in justice"]

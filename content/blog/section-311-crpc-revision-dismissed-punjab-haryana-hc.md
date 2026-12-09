@@ -1,5 +1,6 @@
 ---
 title: "Section 311 CrPC Application Dismissed as Attempt to Fill Lacuna in Evidence: Punjab and Haryana High Court Upholds Trial Court Order"
+seo_title: "Section 311 CrPC Application Dismissed: Cannot Fill Lacuna"
 date: 2024-04-23
 categories: ["Criminal"]
 tags: ["Section 311 CrPC", "Criminal Revision", "Punjab and Haryana High Court"]

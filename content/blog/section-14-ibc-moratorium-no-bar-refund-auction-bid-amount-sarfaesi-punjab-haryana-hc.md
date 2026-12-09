@@ -1,5 +1,6 @@
 ---
 title: "Section 14 IBC Moratorium Does Not Bar Refund of Auction Bid Amount to Purchaser Where SARFAESI Sale Has Been Set Aside: Punjab and Haryana High Court"
+seo_title: "Section 14 IBC Moratorium No Bar to Refund of Auction Bid Amount"
 date: 2024-05-28
 categories: ["Civil"]
 tags: ["Section 14 IBC", "Moratorium", "SARFAESI", "Auction", "Refund", "Recovery Officer", "DRT", "Writ Petition"]

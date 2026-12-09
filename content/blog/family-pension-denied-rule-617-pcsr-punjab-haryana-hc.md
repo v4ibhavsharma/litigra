@@ -1,5 +1,6 @@
 ---
 title: "Family Pension Denied for Failure to Complete One Year Continuous Service Under Rule 6.17 of the Punjab Civil Services Rules: Punjab and Haryana High Court"
+seo_title: "Family Pension Denied Under Rule 6.17, Punjab Civil Services Rules"
 date: 2025-09-13
 categories: ["Service Law"]
 tags: ["Family Pension", "Punjab Civil Services Rules", "Punjab and Haryana High Court", "Service Law"]

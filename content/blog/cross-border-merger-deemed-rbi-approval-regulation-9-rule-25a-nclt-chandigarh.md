@@ -1,5 +1,6 @@
 ---
 title: "Deemed RBI Approval Under Regulation 9 of the FEMA Cross Border Merger Regulations Satisfies Rule 25A: NCLT Chandigarh Directs Meetings in Inbound Merger of Mauritius Holding Company"
+seo_title: "Deemed RBI Approval Satisfies Rule 25A in Inbound Merger: NCLT"
 date: 2026-08-17
 categories: ["Company"]
 tags: ["Cross-Border Merger", "Amalgamation", "Section 234", "Sections 230 to 232", "Rule 25A", "FEMA Cross Border Merger Regulations", "Regulation 9", "First Motion", "Unsecured Creditors", "Section 2(76)", "NCLT Chandigarh"]

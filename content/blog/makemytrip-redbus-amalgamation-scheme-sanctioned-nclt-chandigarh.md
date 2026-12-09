@@ -1,5 +1,6 @@
 ---
 title: "NCLT Chandigarh Sanctions Amalgamation of Redbus India with MakeMyTrip (India) with Capital Reduction and Prospective Appointed Date"
+seo_title: "NCLT Chandigarh Sanctions Redbus and MakeMyTrip Amalgamation"
 date: 2025-12-23
 categories: ["Company"]
 tags: ["Amalgamation", "Sections 230-232", "Section 66", "Capital Reduction", "MakeMyTrip", "Redbus", "NCLT Chandigarh"]

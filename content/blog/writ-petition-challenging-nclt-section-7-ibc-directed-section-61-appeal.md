@@ -1,5 +1,6 @@
 ---
 title: "High Court Declines to Entertain Writ Petition Challenging NCLT Order; Statutory Remedy Under Section 61 IBC Must Be Availed"
+seo_title: "Writ Against NCLT Order Declined: Section 61 IBC Appeal Lies"
 date: 2018-05-04
 categories: ["Insolvency"]
 tags: ["IBC appeal", "NCLT order", "writ jurisdiction", "Section 7 petition", "statutory remedy"]

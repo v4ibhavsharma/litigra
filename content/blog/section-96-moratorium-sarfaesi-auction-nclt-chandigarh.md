@@ -1,5 +1,6 @@
 ---
 title: "Interim Moratorium Under Section 96 IBC Cannot Unsettle a Confirmed SARFAESI Auction: NCLT Chandigarh"
+seo_title: "Section 96 IBC Moratorium Cannot Unsettle SARFAESI Auction"
 date: 2026-03-29
 author: "Vaibhav Sharma"
 categories: ["Insolvency"]

@@ -1,5 +1,6 @@
 ---
 title: "Securities Premium Account Utilised to Write Off Accumulated Losses: NCLT Chandigarh Confirms Reduction of Share Capital Under Sections 66 and 52 of the Companies Act"
+seo_title: "Securities Premium Used to Write Off Losses: NCLT Chandigarh"
 date: 2026-09-21
 categories: ["Company"]
 tags: ["Capital Reduction", "Section 66", "Section 52", "Securities Premium", "Accumulated Losses", "Creditors", "NCLT Chandigarh"]

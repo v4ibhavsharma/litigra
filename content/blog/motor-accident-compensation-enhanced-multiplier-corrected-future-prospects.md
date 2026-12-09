@@ -1,5 +1,6 @@
 ---
 title: "Motor Accident Compensation Enhanced by Rs. 31,66,500 After Correcting Multiplier and Adding Future Prospects and Filial Consortium"
+seo_title: "Motor Accident Compensation Enhanced by Rs. 31,66,500"
 date: 2022-09-18
 categories: ["Civil"]
 tags: ["motor accident", "compensation", "multiplier", "income calculation", "filial consortium"]

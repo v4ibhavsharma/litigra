@@ -1,5 +1,6 @@
 ---
 title: "Appeal Against Acquittal in Section 138 Negotiable Instruments Act Complaint Remanded for Fresh Trial on Evidence of Dishonest Intent"
+seo_title: "Section 138 NI Act Acquittal Appeal Remanded for Fresh Trial"
 date: 2023-12-23
 categories: ["Criminal"]
 tags: ["section-138", "negotiable-instruments", "cheque-dishonour", "appeal", "dishonest-intent"]

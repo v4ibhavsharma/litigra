@@ -1,5 +1,6 @@
 ---
 title: "Service of Summons by Electronic Mail Permitted Under Order 5 Rule 25 CPC on Respondent Residing in United States Where Ordinary and Dasti Process Failed"
+seo_title: "Service of Summons by Email Permitted on Respondent in the USA"
 date: 2019-05-05
 categories: ["Family Law"]
 tags: ["service of summons", "email service", "international service", "CPC", "USA resident"]

@@ -1,5 +1,6 @@
 ---
 title: "NCLT Chandigarh Approves Cross-Border Merger of Mauritius Companies with Indian Company Under Section 234 of the Companies Act Read with FEMA Regulations"
+seo_title: "NCLT Chandigarh Approves Cross-Border Merger Under Section 234"
 date: 2025-03-01
 categories: ["Company"]
 tags: ["Cross-Border Merger", "NCLT", "Section 234", "FEMA", "Companies Act"]

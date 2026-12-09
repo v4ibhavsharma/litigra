@@ -1,5 +1,6 @@
 ---
 title: "Withdrawal of Industrial Plot Allotment Advertisement by PSIEC Does Not Create Vested Right in Applicants: Punjab and Haryana High Court"
+seo_title: "Withdrawn PSIEC Plot Advertisement Creates No Vested Right"
 date: 2025-02-24
 categories: ["Civil"]
 tags: ["PSIEC", "Industrial Plot", "Writ Petition", "Allotment", "Vested Right"]

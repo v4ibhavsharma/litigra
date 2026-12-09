@@ -1,5 +1,6 @@
 ---
 title: "Counter-Offer Constitutes Rejection of Pre-Emption Offer and Doctrine of Ratification Cures Procedural Irregularities in Board Resolutions: NCLT Chandigarh"
+seo_title: "Counter-Offer Rejects Pre-Emption Offer: NCLT Chandigarh"
 date: 2026-01-24
 categories: ["Company"]
 tags: ["Oppression and Mismanagement", "Section 241", "Section 242", "Section 244", "Pre-emption Rights", "Doctrine of Ratification", "NCLT Chandigarh"]

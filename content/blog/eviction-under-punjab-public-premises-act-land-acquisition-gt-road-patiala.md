@@ -1,5 +1,6 @@
 ---
 title: "Eviction of Unauthorised Occupants Under Punjab Public Premises Act Upheld Where Land Acquired for Grain Market Was Never Allotted: Punjab and Haryana High Court"
+seo_title: "Eviction Under Punjab Public Premises Act Upheld by High Court"
 date: 2025-12-02
 categories: ["Civil"]
 tags: ["Eviction", "Punjab Public Premises Act", "Land Acquisition", "Grain Market", "LPA", "Punjab Mandi Board"]

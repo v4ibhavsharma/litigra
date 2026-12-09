@@ -1,5 +1,6 @@
 ---
 title: "Plaint Rejected Under Order 7 Rule 11 CPC for Lack of Territorial Jurisdiction and Bar Under Section 41(h) Specific Relief Act"
+seo_title: "Plaint Rejected Under Order 7 Rule 11 CPC"
 date: 2023-03-03
 categories: ["Civil"]
 tags: ["order-7-rule-11", "cpc", "territorial-jurisdiction", "section-41h", "specific-relief-act"]
